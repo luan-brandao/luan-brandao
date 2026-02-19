@@ -3,10 +3,10 @@
 Engenheiro de Software focado em desenvolvimento de soluções robustas, escaláveis e de alta performance. Atualmente, busco oportunidades como **Desenvolvedor Java Backend**.
 
 ## 🚀 Sobre Mim
-* [cite_start]🎓 **Bacharel em Engenharia de Software** pela Universidade de Vassouras.
-* [cite_start]⚙️ **Experiência Prática:** Atuação com desenvolvimento Backend, APIs REST e arquitetura em camadas.
-* [cite_start]🛠️ **Vivência em DevOps:** Experiência com Docker, PostgreSQL e pipelines de integração contínua.
-* [cite_start]🤝 **Agilidade:** Familiaridade com ritos Scrum (Dailies, Plannings e Sprints) focado em entregas de valor.
+* 🎓 **Bacharel em Engenharia de Software** pela Universidade de Vassouras.
+* ⚙️ **Experiência Prática:** Atuação com desenvolvimento Backend, APIs REST e arquitetura em camadas.
+* 🛠️ **Vivência em DevOps:** Experiência com Docker, PostgreSQL e pipelines de integração contínua.
+* 🤝 **Agilidade:** Familiaridade com ritos Scrum (Dailies, Plannings e Sprints) focado em entregas de valor.
 
 ---
 
