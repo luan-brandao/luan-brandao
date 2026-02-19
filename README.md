@@ -4,9 +4,9 @@ Engenheiro de Software focado em desenvolvimento de soluções robustas, escalá
 
 ## 🚀 Sobre Mim
 * [cite_start]🎓 **Bacharel em Engenharia de Software** pela Universidade de Vassouras.
-* [cite_start]⚙️ **Experiência Prática:** Atuação com desenvolvimento Backend, APIs REST e arquitetura em camadas[cite: 6, 10].
-* [cite_start]🛠️ **Vivência em DevOps:** Experiência com Docker, PostgreSQL e pipelines de integração contínua[cite: 9, 11].
-* [cite_start]🤝 **Agilidade:** Familiaridade com ritos Scrum (Dailies, Plannings e Sprints) focado em entregas de valor[cite: 7].
+* [cite_start]⚙️ **Experiência Prática:** Atuação com desenvolvimento Backend, APIs REST e arquitetura em camadas.
+* [cite_start]🛠️ **Vivência em DevOps:** Experiência com Docker, PostgreSQL e pipelines de integração contínua.
+* [cite_start]🤝 **Agilidade:** Familiaridade com ritos Scrum (Dailies, Plannings e Sprints) focado em entregas de valor.
 
 ---
 
@@ -25,11 +25,6 @@ Engenheiro de Software focado em desenvolvimento de soluções robustas, escalá
 🐳 **Docker** (Conteinerização)
 🗄️ **Bancos de Dados:** PostgreSQL e MySQL
 🚀 **DevOps:** Git, GitHub, CI/CD
-
----
-
-## 📊 Estatísticas
-![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=luan-brandao&layout=compact&theme=vision-glow)
 
 ---
 
