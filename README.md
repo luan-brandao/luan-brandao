@@ -1,17 +1,9 @@
-<h1 align="center">Luan Brandão</h1>
-<h3 align="center">Desenvolvedor Backend Java | Spring Boot • APIs REST • Arquitetura em Camadas</h3>
-
 <p align="center">
-  <img src="https://img.shields.io/badge/Open%20to%20Work-Backend%20Java-success?style=for-the-badge&logo=briefcase&logoColor=white" alt="Open to Work"/>
-</p>
-
-<p align="center">
-  Engenheiro de Software formado pela Universidade de Vassouras, com foco em construção de APIs REST,
-  arquitetura em camadas e boas práticas de engenharia (Clean Code, SOLID). Atuo com o ecossistema Java/Spring
-  e tenho vivência prática com containerização e bancos relacionais.
+  <img src="./readme/header.svg" width="100%" alt="Sobre mim"/>
 </p>
 
 ---
+
 
 ### 🎯 Objetivo atual
 Busco uma posição como **Desenvolvedor Java Backend**, aplicando conhecimento em Spring Boot, arquitetura de APIs
